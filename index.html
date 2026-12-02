@@ -1,0 +1,1905 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>生成AI活用顧問 解約を防ぐ8つの対策と根拠</title>
+    <style>
+      :root {
+        --paper: #f5f2ea;
+        --card: #ffffff;
+        --ink: #1b2321;
+        --sub: #3f4a47;
+        --line: #d9d3c4;
+        --main: #0f3d3a;
+        --main2: #0f6b62;
+        --acc: #b8430f;
+        --och: #8a6100;
+        --unk: #565c5a;
+        --accbg: #fbeee6;
+        --tealbg: #e6f2ef;
+        --ochbg: #f6eed9;
+        --unkbg: #ecebe6;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family:
+          "Noto Sans JP", "Hiragino Sans", "BIZ UDPGothic", "Yu Gothic UI",
+          "Yu Gothic", Meiryo, sans-serif;
+        font-size: 17px;
+        line-height: 1.8;
+        -webkit-text-size-adjust: 100%;
+      }
+      .wrap {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        line-height: 1.4;
+        margin: 0;
+      }
+      p {
+        margin: 0 0 0.8em;
+      }
+      a {
+        color: var(--main2);
+      }
+      .co {
+        font-weight: 700;
+        color: var(--main);
+      }
+      q,
+      .q {
+        quotes: "「" "」";
+        font-weight: 500;
+      }
+      .q::before {
+        content: "「";
+      }
+      .q::after {
+        content: "」";
+      }
+
+      /* header */
+      .top {
+        background: var(--main);
+        color: #fff;
+        padding: 44px 0 40px;
+      }
+      .top .kicker {
+        font-size: 15px;
+        letter-spacing: 0.12em;
+        font-weight: 700;
+        color: #f3c9a8;
+        margin-bottom: 10px;
+      }
+      .top h1 {
+        font-size: 40px;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+      }
+      .top .sub {
+        font-size: 19px;
+        margin-top: 14px;
+        max-width: 820px;
+        color: #eaf3f1;
+      }
+      .top .src {
+        font-size: 15px;
+        margin-top: 18px;
+        color: #d7e6e3;
+      }
+      nav.toc {
+        background: #0b2f2c;
+        position: sticky;
+        top: 0;
+        z-index: 5;
+      }
+      nav.toc .wrap {
+        display: flex;
+        gap: 6px;
+        overflow-x: auto;
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+      nav.toc a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 700;
+        padding: 6px 14px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+      nav.toc a:hover {
+        background: #1c5752;
+      }
+
+      section.blk {
+        padding: 52px 0 8px;
+      }
+      h2 {
+        font-size: 30px;
+        font-weight: 800;
+        color: var(--main);
+        margin-bottom: 8px;
+      }
+      h2 small {
+        display: block;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--acc);
+        letter-spacing: 0.1em;
+        margin-bottom: 4px;
+      }
+      .lead {
+        font-size: 18px;
+        color: var(--sub);
+        max-width: 860px;
+        margin-bottom: 22px;
+      }
+
+      /* conclusion */
+      .concl {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin-top: 20px;
+      }
+      .concl div {
+        background: var(--card);
+        border-radius: 14px;
+        padding: 22px 22px 18px;
+        border-top: 6px solid var(--acc);
+      }
+      .concl b.n {
+        display: block;
+        font-size: 46px;
+        font-weight: 800;
+        line-height: 1.1;
+        color: var(--acc);
+      }
+      .concl b.n span {
+        font-size: 20px;
+        margin-left: 4px;
+        color: var(--ink);
+      }
+      .concl h3 {
+        font-size: 20px;
+        margin: 10px 0 6px;
+      }
+      .concl p {
+        font-size: 17px;
+        margin: 0;
+        color: var(--sub);
+      }
+
+      /* charts */
+      .panel {
+        background: var(--card);
+        border-radius: 14px;
+        padding: 26px 26px 22px;
+        margin-bottom: 18px;
+      }
+      .panel h3 {
+        font-size: 22px;
+        color: var(--main);
+        margin-bottom: 4px;
+      }
+      .panel .cap {
+        font-size: 16px;
+        color: var(--sub);
+        margin-bottom: 16px;
+      }
+      .stack {
+        display: flex;
+        height: 64px;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .stack div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 800;
+        font-size: 18px;
+        border-right: 2px solid #fff;
+        min-width: 0;
+      }
+      .stack div:last-child {
+        border-right: 0;
+      }
+      .g-acc {
+        background: var(--acc);
+      }
+      .g-unk {
+        background: var(--unk);
+      }
+      .g-teal {
+        background: var(--main2);
+      }
+      .g-och {
+        background: var(--och);
+      }
+      .legend {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+        margin-top: 16px;
+      }
+      .legend div {
+        border-radius: 10px;
+        padding: 14px 16px;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+      .legend b {
+        display: block;
+        font-size: 17px;
+      }
+      .legend .num {
+        font-size: 30px;
+        font-weight: 800;
+        line-height: 1.2;
+      }
+      .l-acc {
+        background: var(--accbg);
+      }
+      .l-acc .num {
+        color: var(--acc);
+      }
+      .l-unk {
+        background: var(--unkbg);
+      }
+      .l-unk .num {
+        color: var(--unk);
+      }
+      .l-teal {
+        background: var(--tealbg);
+      }
+      .l-teal .num {
+        color: var(--main2);
+      }
+      .l-och {
+        background: var(--ochbg);
+      }
+      .l-och .num {
+        color: var(--och);
+      }
+      .two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+      .bars {
+        display: grid;
+        gap: 12px;
+      }
+      .bar {
+        display: grid;
+        grid-template-columns: 150px 1fr 64px;
+        align-items: center;
+        gap: 12px;
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .bar i {
+        display: block;
+        height: 30px;
+        border-radius: 6px;
+        background: var(--main2);
+      }
+      .bar i.hot {
+        background: var(--acc);
+      }
+      .bar span.v {
+        white-space: nowrap;
+        font-size: 20px;
+        font-weight: 800;
+        text-align: right;
+      }
+      .note {
+        font-size: 15px;
+        color: var(--sub);
+        margin-top: 14px;
+      }
+
+      /* overview list */
+      .ov {
+        display: grid;
+        gap: 10px;
+      }
+      .ov a {
+        display: grid;
+        grid-template-columns: 54px 1fr 190px 196px;
+        gap: 14px;
+        align-items: center;
+        background: var(--card);
+        border-radius: 12px;
+        padding: 14px 18px;
+        text-decoration: none;
+        color: var(--ink);
+        border-left: 6px solid var(--main2);
+      }
+      .ov a:hover {
+        box-shadow: 0 2px 0 var(--line);
+      }
+      .ov .no {
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--main);
+      }
+      .ov b {
+        font-size: 19px;
+        display: block;
+      }
+      .ov .d {
+        font-size: 16px;
+        color: var(--sub);
+        line-height: 1.6;
+      }
+      .ov .hit {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--sub);
+        line-height: 1.5;
+      }
+      .tag {
+        display: inline-block;
+        font-size: 14px;
+        font-weight: 800;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: var(--tealbg);
+        color: var(--main);
+        white-space: nowrap;
+      }
+      .tag.now {
+        background: var(--acc);
+        color: #fff;
+      }
+      .tag.next {
+        background: var(--main2);
+        color: #fff;
+      }
+      .tag.dec {
+        background: var(--och);
+        color: #fff;
+      }
+
+      /* measure cards */
+      .m {
+        background: var(--card);
+        border-radius: 16px;
+        margin: 0 0 22px;
+        overflow: hidden;
+        scroll-margin-top: 64px;
+      }
+      .m-h {
+        display: grid;
+        grid-template-columns: 72px 1fr;
+        gap: 18px;
+        padding: 24px 26px 18px;
+        border-bottom: 1px solid var(--line);
+        align-items: start;
+      }
+      .m-n {
+        width: 64px;
+        height: 64px;
+        border-radius: 14px;
+        background: var(--main);
+        color: #fff;
+        font-size: 34px;
+        font-weight: 800;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .m-h h3 {
+        font-size: 25px;
+        font-weight: 800;
+        color: var(--main);
+      }
+      .m-h .m-lead {
+        font-size: 17px;
+        color: var(--sub);
+        margin: 6px 0 10px;
+      }
+      .m-tags {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .m-b {
+        display: grid;
+        grid-template-columns: 1.05fr 1fr;
+      }
+      .do {
+        padding: 22px 26px 22px;
+      }
+      .ev {
+        padding: 22px 26px 22px;
+        background: var(--accbg);
+        border-left: 5px solid var(--acc);
+      }
+      .m h4 {
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        margin-bottom: 10px;
+      }
+      .do h4 {
+        color: var(--main2);
+      }
+      .ev h4 {
+        color: var(--acc);
+      }
+      .do ol,
+      .ev ul,
+      .do ul {
+        margin: 0;
+        padding-left: 1.3em;
+      }
+      .do li,
+      .ev li {
+        margin-bottom: 0.55em;
+      }
+      .do li ul {
+        margin-top: 0.3em;
+      }
+      .do li ul li {
+        margin-bottom: 0.2em;
+      }
+      .meta {
+        margin: 16px 0 0;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 6px 14px;
+        font-size: 16px;
+        border-top: 1px dashed var(--line);
+        padding-top: 14px;
+      }
+      .meta dt {
+        font-weight: 800;
+        color: var(--main);
+        white-space: nowrap;
+      }
+      .meta dd {
+        margin: 0;
+      }
+      .read {
+        display: block;
+        font-size: 15px;
+        font-weight: 800;
+        color: var(--och);
+        margin-right: 4px;
+      }
+      .ev li.read-li {
+        list-style: none;
+        margin-left: -1.3em;
+        background: #fff;
+        border-radius: 8px;
+        padding: 10px 14px;
+      }
+      .box {
+        background: var(--tealbg);
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin-top: 14px;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+      .box b {
+        color: var(--main);
+      }
+
+      /* company actions */
+      .acts {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .act {
+        background: var(--card);
+        border-radius: 12px;
+        padding: 18px 20px;
+        border-top: 5px solid var(--acc);
+      }
+      .act.calm {
+        border-top-color: var(--main2);
+      }
+      .act h4 {
+        font-size: 20px;
+        color: var(--main);
+        margin-bottom: 2px;
+      }
+      .act .when {
+        font-size: 15px;
+        font-weight: 800;
+        color: var(--acc);
+      }
+      .act p {
+        font-size: 16px;
+        margin: 8px 0 0;
+        line-height: 1.7;
+      }
+      .act p b {
+        color: var(--main);
+      }
+      h3.sec {
+        font-size: 22px;
+        color: var(--main);
+        margin: 26px 0 12px;
+      }
+
+      /* schedule */
+      .sch {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+      .sch div {
+        background: var(--card);
+        border-radius: 12px;
+        padding: 20px 22px;
+      }
+      .sch h3 {
+        font-size: 21px;
+        color: #fff;
+        background: var(--main);
+        margin: -20px -22px 14px;
+        padding: 12px 22px;
+        border-radius: 12px 12px 0 0;
+      }
+      .sch div:first-child h3 {
+        background: var(--acc);
+      }
+      .sch ul {
+        margin: 0;
+        padding-left: 1.2em;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+      .sch li {
+        margin-bottom: 0.5em;
+      }
+
+      .dec {
+        display: grid;
+        gap: 10px;
+        counter-reset: d;
+      }
+      .dec div {
+        background: var(--card);
+        border-radius: 12px;
+        padding: 16px 20px 16px 64px;
+        position: relative;
+      }
+      .dec div::before {
+        counter-increment: d;
+        content: counter(d);
+        position: absolute;
+        left: 18px;
+        top: 16px;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: var(--och);
+        color: #fff;
+        font-weight: 800;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .dec b {
+        font-size: 18px;
+        display: block;
+      }
+      .dec span {
+        font-size: 16px;
+        color: var(--sub);
+      }
+
+      .limits {
+        background: var(--card);
+        border-radius: 12px;
+        padding: 22px 26px;
+        font-size: 16px;
+      }
+      .limits ul {
+        margin: 0;
+        padding-left: 1.2em;
+      }
+      .limits li {
+        margin-bottom: 0.5em;
+      }
+      footer {
+        padding: 36px 0 60px;
+        font-size: 15px;
+        color: var(--sub);
+      }
+
+      @media (max-width: 860px) {
+        .top h1 {
+          font-size: 30px;
+        }
+        .top .sub {
+          font-size: 17px;
+        }
+        h2 {
+          font-size: 25px;
+        }
+        .concl,
+        .legend,
+        .two,
+        .m-b,
+        .acts,
+        .sch {
+          grid-template-columns: 1fr;
+        }
+        .legend {
+          grid-template-columns: 1fr 1fr;
+        }
+        .ov a {
+          grid-template-columns: 40px 1fr;
+          row-gap: 6px;
+        }
+        .ov .hit,
+        .ov .st {
+          grid-column: 2;
+        }
+        .m-h {
+          grid-template-columns: 52px 1fr;
+          gap: 12px;
+          padding: 18px 16px 14px;
+        }
+        .m-n {
+          width: 48px;
+          height: 48px;
+          font-size: 26px;
+          border-radius: 10px;
+        }
+        .m-h h3 {
+          font-size: 21px;
+        }
+        .do,
+        .ev {
+          padding: 18px 16px;
+        }
+        .ev {
+          border-left: 0;
+          border-top: 5px solid var(--acc);
+        }
+        .bar {
+          grid-template-columns: 104px 1fr 56px;
+          font-size: 15px;
+        }
+        .wrap {
+          padding: 0 16px;
+        }
+        .panel {
+          padding: 20px 16px;
+        }
+        .stack div {
+          font-size: 15px;
+        }
+        .co {
+          white-space: normal;
+        }
+      }
+      @media print {
+        nav.toc {
+          display: none;
+        }
+        .m,
+        .panel,
+        .act {
+          break-inside: avoid;
+        }
+        body {
+          background: #fff;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <div class="kicker">生成AI活用顧問 ｜ 12/2 MTG 用</div>
+        <h1>解約を防ぐ8つの対策と、その根拠</h1>
+        <p class="sub">
+          終了・終了予定29社の理由を材料に、「何を・誰が・いつ・どの数字で」まで具体化しました。すべての対策に、集計にある社数と先方の言葉を根拠として付けています。
+        </p>
+        <p class="src">
+          出典：「生成AI活用顧問
+          解約理由の集計」（2026年12月1日時点）　／　作成：2026年12月2日　／　社名は記号に置き換えています（対応表は社内保管）
+        </p>
+      </div>
+    </header>
+    <nav class="toc">
+      <div class="wrap">
+        <a href="#summary">結論</a><a href="#numbers">数字</a
+        ><a href="#overview">対策一覧</a><a href="#measures">対策と根拠</a
+        ><a href="#thismonth">今月の会社別</a><a href="#schedule">進め方</a
+        ><a href="#decide">決めること</a><a href="#limits">前提</a>
+      </div>
+    </nav>
+
+    <main class="wrap">
+      <section class="blk" id="summary">
+        <h2><small>結論</small>解約は「更新の場面」より前に決まっている</h2>
+        <p class="lead">
+          引き止めの話術よりも、最初の契約期間の中身と、満了3か月前までの動き方を変えることが、いちばん効きます。
+        </p>
+        <div class="concl">
+          <div>
+            <b class="n">26<span>／29社</span></b>
+            <h3>最初の契約期間で終了</h3>
+            <p>
+              更新を経てから終えたのは3社だけ。初回期間で「続ける理由」を作れているかが分かれ目です。
+            </p>
+          </div>
+          <div>
+            <b class="n">8<span>／16社</span></b>
+            <h3>満了の約2か月以上前に申出</h3>
+            <p>
+              申出の時期が分かる16社の半数。満了2か月前に更新の話を始めても、先方はもう決めています。
+            </p>
+          </div>
+          <div>
+            <b class="n">13<span>／29社</span></b>
+            <h3>当社の動き方で変えられる</h3>
+            <p>
+              使いこなせない5社、当社の対応が原因1社、理由が分からない7社。仕組みで減らせる範囲です。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="blk" id="numbers">
+        <h2><small>数字の全体像</small>29社を「打ち手の種類」で4つに分ける</h2>
+        <p class="lead">
+          理由の分類（A〜G）を、当社が何をできるかで束ね直しました。対策はこの4つの山に対応させています。
+        </p>
+
+        <div class="panel">
+          <h3>終了・終了予定 29社の内訳</h3>
+          <p class="cap">
+            帯の長さは社数。記号は集計の分類（B 使いこなせない／G 当社の対応／F
+            理由不明／A 卒業／E 別サービスへ／C 業績・資金／D 個人の事情）。
+          </p>
+          <div
+            class="stack"
+            role="img"
+            aria-label="B5社 G1社 F7社 A6社 E2社 C7社 D1社"
+          >
+            <div class="g-acc" style="flex: 5">B 5</div>
+            <div class="g-acc" style="flex: 1">G</div>
+            <div class="g-unk" style="flex: 7">F 7</div>
+            <div class="g-teal" style="flex: 6">A 6</div>
+            <div class="g-teal" style="flex: 2">E 2</div>
+            <div class="g-och" style="flex: 7">C 7</div>
+            <div class="g-och" style="flex: 1">D</div>
+          </div>
+          <div class="legend">
+            <div class="l-acc">
+              <span class="num">6社</span><b>進め方で防げる</b>B 使いこなせない
+              5社＋G 当社の対応 1社 → 対策1・2・7
+            </div>
+            <div class="l-unk">
+              <span class="num">7社</span
+              ><b>理由が分からない</b>F。7社とも鈴木さんが窓口の案件 → 対策8
+            </div>
+            <div class="l-teal">
+              <span class="num">8社</span><b>受け皿があれば残せた可能性</b>A
+              卒業 6社＋E 別サービスへ 2社 → 対策3・4
+            </div>
+            <div class="l-och">
+              <span class="num">8社</span><b>止めにくいが関係は残せる</b>C
+              業績・資金 7社＋D 個人の事情 1社 → 対策5・6
+            </div>
+          </div>
+        </div>
+
+        <div class="two">
+          <div class="panel">
+            <h3>契約した期間</h3>
+            <p class="cap">
+              半年以下で終えた先が18社。最も多い終わり方は「6か月契約の満了」。
+            </p>
+            <div class="bars">
+              <div class="bar">
+                <span>3か月以下</span><i class="hot" style="width: 72.7%"></i
+                ><span class="v">8社</span>
+              </div>
+              <div class="bar">
+                <span>5〜6か月</span><i class="hot" style="width: 90.9%"></i
+                ><span class="v">10社</span>
+              </div>
+              <div class="bar">
+                <span>11〜13か月</span><i style="width: 100%"></i
+                ><span class="v">11社</span>
+              </div>
+            </div>
+            <p class="note">
+              11〜13か月の11社のうち、更新を経たのは3社（<span class="co">C4社</span>・<span class="co">A6社</span>・<span class="co">A4社</span>）。残りは1年契約の初回満了です。
+            </p>
+          </div>
+          <div class="panel">
+            <h3>申出が届いた時期（満了から数えて）</h3>
+            <p class="cap">
+              満了前に申出があり、日付が分かる16社。途中解約と満了後の連絡は除く。
+            </p>
+            <div class="bars">
+              <div class="bar">
+                <span>約2か月以上前</span><i class="hot" style="width: 100%"></i
+                ><span class="v">8社</span>
+              </div>
+              <div class="bar">
+                <span>約1か月前</span><i style="width: 62.5%"></i
+                ><span class="v">5社</span>
+              </div>
+              <div class="bar">
+                <span>1か月未満</span><i style="width: 37.5%"></i
+                ><span class="v">3社</span>
+              </div>
+            </div>
+            <p class="note">
+              集計の「申出日」と「期間」から当方で数えました（満了が月だけの先は月末として計算）。「約2か月以上前」は満了の54〜107日前、「約1か月前」は30〜38日前、「1か月未満」は10〜27日前です。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="blk" id="overview">
+        <h2><small>対策一覧</small>8つの対策と、始める順番</h2>
+        <p class="lead">
+          費用がかからず今週始められるものを先に置いています。番号を押すと詳細に移ります。
+        </p>
+        <div class="ov">
+          <a href="#m1"
+            ><span class="no">1</span
+            ><span
+              ><b>兆しを月1回点検し、黄信号に14日以内で動く</b
+              ><span class="d"
+                >MTG回数・宿題・返信日を1行で記録し、基準に触れたら立て直し面談を入れる</span
+              ></span
+            ><span class="hit">効く先：B 5社と、兆しが出ていた3社</span
+            ><span class="st"><span class="tag now">今週から</span></span></a
+          >
+          <a href="#m7"
+            ><span class="no">7</span
+            ><span
+              ><b>事例を出す前に、先方の書面了承を取る</b
+              ><span class="d"
+                >原稿を見せ、返信をもらってから公開。途中のものを「完了」と書かない</span
+              ></span
+            ><span class="hit">効く先：G 1社（当社起因）</span
+            ><span class="st"><span class="tag now">今週から</span></span></a
+          >
+          <a href="#m8"
+            ><span class="no">8</span
+            ><span
+              ><b>終了理由を3問で聞き、必ず残す</b
+              ><span class="d"
+                >窓口が誰でも同じ3問。ヨミ表突合シートに理由と分類の欄を足す</span
+              ></span
+            ><span class="hit">効く先：F 7社（理由不明）</span
+            ><span class="st"><span class="tag now">今週から</span></span></a
+          >
+          <a href="#m5"
+            ><span class="no">5</span
+            ><span
+              ><b>申出には「休止・縮小・スポット」を必ず示す</b
+              ><span class="d"
+                >了承の前に1往復。戻りたいと言った先は再開候補リストで追う</span
+              ></span
+            ><span class="hit">効く先：C 7社・D 1社</span
+            ><span class="st"><span class="tag now">今週から</span></span></a
+          >
+          <a href="#m3"
+            ><span class="no">3</span
+            ><span
+              ><b>更新の話を、満了3か月前に始める</b
+              ><span class="d"
+                >更新前レビューを日程に固定し、2か月前までに意向をヨミ表に書く</span
+              ></span
+            ><span class="hit">効く先：初回期間で終える26社</span
+            ><span class="st"
+              ><span class="tag next">12月の更新先から</span></span
+            ></a
+          >
+          <a href="#m2"
+            ><span class="no">2</span
+            ><span
+              ><b>最初の90日で成果を1つ出す設計にする</b
+              ><span class="d"
+                >ゴールシート1枚、宿題の肩代わり、30日目の納品、90日目の振り返り</span
+              ></span
+            ><span class="hit">効く先：B 5社、3か月以下の8社</span
+            ><span class="st"
+              ><span class="tag next">次の契約・更新から</span></span
+            ></a
+          >
+          <a href="#m4"
+            ><span class="no">4</span
+            ><span
+              ><b>卒業後の受け皿をメニューにする</b
+              ><span class="d"
+                >守りの整備・縮小継続・スポットの3つを、当社から先に示す</span
+              ></span
+            ><span class="hit">効く先：A 6社・E 2社</span
+            ><span class="st"
+              ><span class="tag dec">値段と範囲の決定が要る</span></span
+            ></a
+          >
+          <a href="#m6"
+            ><span class="no">6</span
+            ><span
+              ><b>契約と入金の決まりを整える</b
+              ><span class="d"
+                >中途解約の条件を契約書に書く。初回入金を確認してから始める</span
+              ></span
+            ><span class="hit">効く先：途中解約・未入金の3社</span
+            ><span class="st"
+              ><span class="tag dec">条件の決定が要る</span></span
+            ></a
+          >
+        </div>
+      </section>
+
+      <section class="blk" id="measures">
+        <h2><small>対策と根拠</small>1つずつ、やることと根拠を並べる</h2>
+        <p class="lead">
+          左が「やること」、右が「根拠」です。根拠は集計にある事実と先方の言葉。当方の読み取りには「読み取り」と付けて区別しています。
+        </p>
+
+        <!-- 1 -->
+        <article class="m" id="m1">
+          <div class="m-h">
+            <span class="m-n">1</span>
+            <div>
+              <h3>兆しを月1回点検し、黄信号に14日以内で動く</h3>
+              <p class="m-lead">
+                終わる前には同じ兆しが出ていました。兆しから申出までは1〜2か月あり、月1回の点検で間に合います。
+              </p>
+              <div class="m-tags">
+                <span class="tag now">今週から・費用なし</span
+                ><span class="tag">効く分類：B、兆しのある全社</span>
+              </div>
+            </div>
+          </div>
+          <div class="m-b">
+            <div class="do">
+              <h4>やること</h4>
+              <ol>
+                <li>
+                  毎月の第1営業日に、顧問先ごとに次の5項目を1行で書く（ヨミ表突合シートに列を足す）。
+                  <ul>
+                    <li>当月のMTG実施回数と、契約上の回数</li>
+                    <li>リスケの回数</li>
+                    <li>宿題が進んだか、止まったか</li>
+                    <li>先方から最後に返信があった日</li>
+                    <li>MTGの中心がAI活用だったか</li>
+                  </ul>
+                </li>
+                <li>
+                  次のどれか1つに当たれば「黄信号」とする。
+                  <ul>
+                    <li>月のMTGが0回</li>
+                    <li>リスケが2回続く</li>
+                    <li>宿題が2回続けて進まない</li>
+                    <li>先方の返信が14日ない</li>
+                    <li>AI以外の話が2回続けて中心になる</li>
+                    <li>先方から「活用できていない」という趣旨の言葉が出る</li>
+                  </ul>
+                </li>
+                <li>
+                  黄信号の先には、14日以内に窓口が30分の「立て直し面談」を入れる。決めることは3つに固定する。①残り期間で仕上げる成果物を1つに絞る　②宿題のうち当社が代わりに作る範囲　③次回のMTG日。
+                </li>
+                <li>
+                  黄信号が2か月続く先、満了3か月前の時点で黄信号の先は「赤信号」。鈴木さんが直接連絡し、休止・縮小も含めて話す（対策5へ）。
+                </li>
+              </ol>
+              <dl class="meta">
+                <dt>担当</dt>
+                <dd>記入は各案件の窓口。点検は月初の定例で15分。</dd>
+                <dt>測り方</dt>
+                <dd>
+                  黄信号の件数／14日以内に面談できた割合／黄信号だった先の更新数。
+                </dd>
+              </dl>
+            </div>
+            <div class="ev">
+              <h4>根拠</h4>
+              <ul>
+                <li>
+                  <b>MTGが開かれない・枠が余る。</b
+                  ><span class="co">B2社</span>は6・7月のMTGが0回、8月1回で、9/1に申出。<span class="co">A4社</span>は10/13のリスケ以降MTGを確認できず、11/4に申出。<span class="co">C2社</span>は6/3から中断し、8/4に申出。<span class="co">A1社</span>は<span
+                    class="q"
+                    >３～４月も活用していない状況</span
+                  >のあと4/30に申出。
+                </li>
+                <li>
+                  <b>宿題が止まる。</b><span class="co">B4社</span>は<span class="q"
+                    >作業がたまっていてわからなくなった</span
+                  >。継続中の<span class="co">K1社</span>も宿題が止まり、9/24以降は催促に返信がない。
+                </li>
+                <li>
+                  <b>AI以外の話が増える。</b><span class="co">B3社</span>は社内記録に<span class="q"
+                    >AI以外の話も多く…あまりAI活用についてご支援できていなかった</span
+                  >。継続中の<span class="co">K5社</span>にも同じ懸念がある。
+                </li>
+                <li>
+                  <b>先方が自分で言っている。</b><span class="co">B5社</span>は4/22に<span class="q"
+                    >有効活用できていないなぁ〜</span
+                  ><span class="q">惰性で半年間続けるのはもったいない</span
+                  >。<span class="co">B1社</span>は<span class="q">なかなか活用しきれていない</span>。
+                </li>
+                <li class="read-li">
+                  <span class="read">読み取り</span
+                  ><span class="co">B5社</span>は4月に進め方を作り直したのに、満了で終わりました。作り直すだけでは足りず、「残り期間で仕上げる成果物を1つ決める」ところまで踏み込む必要があると考え、面談で決めることを3つに固定しています。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="m" id="m2">
+          <div class="m-h">
+            <span class="m-n">2</span>
+            <div>
+              <h3>最初の90日で成果を1つ出す設計にする</h3>
+              <p class="m-lead">
+                29社のうち26社が最初の契約期間で終えています。初回期間のうちに「動くもの」を1つ渡せるかが勝負です。
+              </p>
+              <div class="m-tags">
+                <span class="tag next">次の新規契約・更新から</span
+                ><span class="tag">効く分類：B、3か月以下の8社</span>
+              </div>
+            </div>
+          </div>
+          <div class="m-b">
+            <div class="do">
+              <h4>やること</h4>
+              <ol>
+                <li>
+                  初回のMTGで、A4で1枚の「ゴールシート」を先方と一緒に書く。
+                  <ul>
+                    <li>90日で仕上げる業務を1〜2件</li>
+                    <li>完成の定義（何が動いていれば完成か）</li>
+                    <li>先方の担当者と、週に使える時間</li>
+                    <li>当社が代わりに作る範囲</li>
+                    <li>MTGの回数と1回の時間</li>
+                  </ul>
+                </li>
+                <li>
+                  毎回のMTGは、最初の5分でゴールシートを画面に出して進み具合を確かめる。AI以外の相談は残りの時間で受ける。
+                </li>
+                <li>
+                  宿題は「先方が30分でできる大きさ」に切る。2回止まったら、当社が作って渡す。
+                </li>
+                <li>
+                  30日目までに、最初の「動くもの」（プロンプト集、GPTs、自動化1本など）を必ず渡す。
+                </li>
+                <li>
+                  90日目に振り返りの回を置き、成果と次の90日の計画を1枚で見せる。次のテーマを切らさない。
+                </li>
+                <li>
+                  MTGの時間や回数を変えるときは、理由を添えてチャットで事前に合意を取る。
+                </li>
+              </ol>
+              <dl class="meta">
+                <dt>担当</dt>
+                <dd>各案件の窓口。ゴールシートの雛形は12月中に1つ作る。</dd>
+                <dt>測り方</dt>
+                <dd>
+                  30日目までに納品できた割合／90日の振り返りを実施した割合／初回期間の更新数。
+                </dd>
+              </dl>
+            </div>
+            <div class="ev">
+              <h4>根拠</h4>
+              <ul>
+                <li>
+                  <b>初回期間で終わる先が26社。</b
+                  >3か月以下が8社、5〜6か月が10社。「6か月契約の満了」が最も多い終わり方。
+                </li>
+                <li>
+                  <b>成果が見えないという声。</b>継続中の<span class="co">K1社</span>は11/4に<span
+                    class="q"
+                    >成果が見えない</span
+                  ><span class="q">投げられた感じ</span>。
+                </li>
+                <li>
+                  <b>宿題を先方任せにすると止まる。</b
+                  ><span class="co">B4社</span>（3か月で終了）と<span class="co">K1社</span>は、どちらも宿題の停滞が先に出ていた。
+                </li>
+                <li>
+                  <b>進め方の食い違い。</b><span class="co">B3社</span>は<span class="q"
+                    >途中で貴社が来月から30分にしますって無邪気に言っていた気がしますがw</span
+                  >。議事録にも<span class="q"
+                    >進め方について双方に認識の齟齬</span
+                  >。
+                </li>
+                <li>
+                  <b>テーマ切れ。</b
+                  ><span class="co">B2社</span>は「テーマが見つかったら再開したい」（要約）。次のテーマが先に置かれていれば、止める理由が1つ減る。
+                </li>
+                <li>
+                  <b>雑談で時間が終わる。</b>継続中の<span class="co">K5社</span>は<span class="q"
+                    >雑談や方針相談で時間が終了し実装が停滞する</span
+                  >という懸念から、月3回の体制にしている。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="m" id="m3">
+          <div class="m-h">
+            <span class="m-n">3</span>
+            <div>
+              <h3>更新の話を、満了3か月前に始める</h3>
+              <p class="m-lead">
+                集計の対策案は「2か月前」でしたが、日付を数えると、その時点で半数はもう申出を済ませています。1か月前倒しを提案します。
+              </p>
+              <div class="m-tags">
+                <span class="tag next">12月の更新先から</span
+                ><span class="tag">効く分類：初回期間で終える全社</span>
+              </div>
+            </div>
+          </div>
+          <div class="m-b">
+            <div class="do">
+              <h4>やること</h4>
+              <ol>
+                <li>
+                  ヨミ表の満了日から逆算し、満了3か月前の「更新前レビュー」の日を契約時に決めておく。6か月契約なら、対策2の90日振り返りと同じ回になる。
+                </li>
+                <li>
+                  レビューで見せるものは3つ。①ここまでの成果　②次の期間でやること　③続け方の選択肢（同じ条件・縮小・休止・卒業後メニュー）。
+                </li>
+                <li>
+                  満了2か月前までに意向を聞き、ヨミ表に「更新・縮小・休止・終了・未確認」のどれかを書く。「未確認」のまま満了1か月前を迎えない。
+                </li>
+                <li>
+                  トライアル（1〜3か月）は、始めるときに「本契約に進む判断の基準」を決め、満了の3週間前に判断の回を置く。
+                </li>
+              </ol>
+              <dl class="meta">
+                <dt>担当</dt>
+                <dd>
+                  各案件の窓口。月初の点検（対策1）で、3か月以内に満了する先を読み上げる。
+                </dd>
+                <dt>測り方</dt>
+                <dd>
+                  満了3か月前にレビューを実施した割合／満了1か月前に「未確認」が残った件数。
+                </dd>
+              </dl>
+            </div>
+            <div class="ev">
+              <h4>根拠</h4>
+              <ul>
+                <li>
+                  <b>16社のうち8社が、満了の約2か月以上前に申出。</b
+                  ><span class="co">C4社</span>（8/22に申出、11/30満了）、<span class="co">F4社</span>（10/16、2027年1月満了）、<span class="co">F3社</span>（10/13、12/31）、<span class="co">A1社</span>（4/30、6月）、<span class="co">B2社</span>（9/1、10月）、<span class="co">A4社</span>（11/4、12/31）、<span class="co">B1社</span>（8/2、9月）、<span class="co">A6社</span>（9/7、10月）。
+                </li>
+                <li>
+                  <b>約1か月前が5社、1か月未満が3社。</b
+                  >1か月未満の3社のうち2社（<span class="co">C5社</span>・<span class="co">C6社</span>）は、業績・資金繰りの急変によるもの。
+                </li>
+                <li>
+                  <b>いまも更新が未確定の先がある。</b
+                  ><span class="co">K2社</span>と<span class="co">K3社</span>は12/31で期間が終わるが、ヨミ表に更新の行がない。<span class="co">K1社</span>は11/30でトライアルが終わり、12月以降が未定。
+                </li>
+                <li>
+                  <b>トライアルは本契約に進みにくい。</b
+                  >3か月以下で終えた先が8社。<span class="co">A2社</span>は3か月のトライアル満了で終了。
+                </li>
+                <li class="read-li">
+                  <span class="read">読み取り</span
+                  >申出の文面は「社内で検討した結果」（<span class="co">F3社</span>）のように、決定の報告として届いています。検討が始まる前に当社から次の計画を出す必要があり、そのために3か月前としました。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="m" id="m4">
+          <div class="m-h">
+            <span class="m-n">4</span>
+            <div>
+              <h3>卒業後の受け皿をメニューにする</h3>
+              <p class="m-lead">
+                「社内で使えるようになった」は6社で、理由が分かった22社の27%。成功して終わる先に、次に頼むものがありません。
+              </p>
+              <div class="m-tags">
+                <span class="tag dec">値段と範囲の決定が要る</span
+                ><span class="tag">効く分類：A、E</span>
+              </div>
+            </div>
+          </div>
+          <div class="m-b">
+            <div class="do">
+              <h4>やること</h4>
+              <ol>
+                <li>
+                  更新前レビュー（対策3）で「自走できる」と見た先には、同じ条件の更新を出さず、次の3つを並べて見せる。
+                  <ul>
+                    <li>
+                      <b>守りの整備</b
+                      >（期間を区切る）：利用ガイドライン、推進体制と担当、情報管理のルール、社内展開の計画
+                    </li>
+                    <li><b>縮小して継続</b>：ライトプラン、月1回の点検</li>
+                    <li><b>必要なときだけ</b>：スポット相談、AI経営者クラブ</li>
+                  </ul>
+                </li>
+                <li>
+                  「卒業」は当社から先に言う。「ここまでで自走できます。次はこの3つです」と示し、先方が終了を切り出すのを待たない。
+                </li>
+                <li>
+                  守りの整備は、小さく期間を区切った形にする（下の読み取りを参照）。
+                </li>
+                <li>
+                  卒業した先には半年後に近況を聞く。先方の了承を得たうえで、事例化と紹介をお願いする（公開の手順は対策7）。
+                </li>
+              </ol>
+              <dl class="meta">
+                <dt>担当</dt>
+                <dd>
+                  メニューの名前・範囲・値段は鈴木さんと橋本さんで決める（12月中）。
+                </dd>
+                <dt>測り方</dt>
+                <dd>卒業と判断した先のうち、何らかの形で取引が残った数。</dd>
+              </dl>
+            </div>
+            <div class="ev">
+              <h4>根拠</h4>
+              <ul>
+                <li>
+                  <b>先方が次の課題を自分で挙げている。</b><span class="co">A3社</span>は<span
+                    class="q"
+                    >推進体制、ガイドラインが未整備…投資と時間が必要</span
+                  >。
+                </li>
+                <li>
+                  <b>スポットの受け口を求める言葉。</b><span class="co">A2社</span>は<span class="q"
+                    >まずは現体制で走らせてみたい</span
+                  ><span class="q">スポットなどでもご相談</span>。
+                </li>
+                <li>
+                  <b>役割が変わっている。</b
+                  ><span class="co">A4社</span>は社内でAIエンジニアを採用して内製化が進み、「継続する必然性が薄れた」（議事録の要約）。教える役から、点検と相談の役へ。
+                </li>
+                <li>
+                  <b>別メニューがあれば取引は続く。</b
+                  ><span class="co">E1社</span>はリード獲得支援へ差し替え、<span class="co">E2社</span>はAI経営者クラブへの移行を検討。<span class="co">C3社</span>もCEO
+                  AI Bootcampを申し込んで<span class="q"
+                    >こちらは卒業しようと思っていた</span
+                  >。
+                </li>
+                <li>
+                  <b>卒業の裏に未活用もある。</b><span class="co">A1社</span>は<span class="q"
+                    >社内に大分生成AI活用が根付いた</span
+                  >一方で<span class="q">３～４月も活用していない状況</span
+                  >。対策1と併せて見る。
+                </li>
+                <li class="read-li">
+                  <span class="read">読み取り</span><span class="co">A3社</span>は同じ文面で<span
+                    class="q"
+                    >いったん、AI関連の投資を整理</span
+                  >とも書いています。大きな追加契約は通りにくいので、受け皿は「小さく、期間を区切る」形が合うと考えます。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="m" id="m5">
+          <div class="m-h">
+            <span class="m-n">5</span>
+            <div>
+              <h3>申出には「休止・縮小・スポット」を必ず示す</h3>
+              <p class="m-lead">
+                業績や個人の事情は品質では防げません。残せた2社は、どちらも「やめる」以外の形を取れた先でした。
+              </p>
+              <div class="m-tags">
+                <span class="tag now">今週から</span
+                ><span class="tag">効く分類：C、D</span>
+              </div>
+            </div>
+          </div>
+          <div class="m-b">
+            <div class="do">
+              <h4>やること</h4>
+              <ol>
+                <li>
+                  申出を受けたら、翌営業日までに決まった形で返す。①お礼　②理由の確認（対策8の3問）　③3つの選択肢。
+                  <ul>
+                    <li><b>休止</b>：期間を決め、再開の予定日を仮に置く</li>
+                    <li><b>縮小</b>：ライトプラン</li>
+                    <li><b>スポット</b>：必要なときだけ</li>
+                  </ul>
+                </li>
+                <li>
+                  業績・資金が理由の先には、費用がゼロになる「休止」を最初に出す。縮小はその次。
+                </li>
+                <li>
+                  その場で了承しない。選択肢を示してから了承する（1往復を必ず入れる）。
+                </li>
+                <li>
+                  「戻りたい」と言った先は再開候補リストに載せる。項目は、社名・終了日・先方の言葉・次に連絡する日（終了の3か月後と6か月後）・担当。
+                </li>
+                <li>
+                  最初の連絡先は、5月末に止めた<span class="co">C5社</span>と<span class="co">C6社</span>。終了から6か月が過ぎている。
+                </li>
+              </ol>
+              <dl class="meta">
+                <dt>担当</dt>
+                <dd>
+                  申出を受けた窓口が返信。再開候補リストは月初の点検で確認。
+                </dd>
+                <dt>測り方</dt>
+                <dd>
+                  申出のうち休止・縮小・スポットで残った数／再開候補から再契約した数。
+                </dd>
+              </dl>
+            </div>
+            <div class="ev">
+              <h4>根拠</h4>
+              <ul>
+                <li>
+                  <b>残せた実例が2件。</b
+                  ><span class="co">K6社</span>は8/3に終了の申出があったが、ライトプランに縮小して継続（2027/2/28まで）。<span class="co">K4社</span>は8〜10月の休止を経て11/1に再開。
+                </li>
+                <li>
+                  <b>有料の縮小案だけでは足りない。</b
+                  ><span class="co">C5社</span>にはライトプランでの継続を提案したが不成立。理由は<span
+                    class="q"
+                    >業績との兼ね合い</span
+                  >。
+                </li>
+                <li>
+                  <b>戻る意向を口にした先がある。</b><span class="co">C6社</span>は<span class="q"
+                    >また売上が安定してきたタイミングで是非ご相談させていただければ</span
+                  >。<span class="co">C4社</span>は「事業が安定した後にまた相談したい」（要約）。<span class="co">D1社</span>は「状況が変われば再相談」。<span class="co">B2社</span>は「テーマが見つかったら再開したい」（要約）。
+                </li>
+                <li>
+                  <b>C・Dは8社。</b
+                  >理由が分かった22社の36%で、最も大きい山。ここを追わないと、戻る先を取りこぼす。
+                </li>
+                <li class="read-li">
+                  <span class="read">読み取り</span
+                  ><span class="co">C6社</span>の申出は即日で了承しています。資金繰りが理由なら引き止めは難しいものの、再開の予定日を仮に置くことはできたと考え、「1往復を入れる」を手順にしました。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="m" id="m6">
+          <div class="m-h">
+            <span class="m-n">6</span>
+            <div>
+              <h3>契約と入金の決まりを整える</h3>
+              <p class="m-lead">
+                解約を減らす策ではなく、解約が起きたときの損失と揉めごとを小さくする策です。
+              </p>
+              <div class="m-tags">
+                <span class="tag dec">条件の決定が要る</span
+                ><span class="tag">効く範囲：途中解約、未入金</span>
+              </div>
+            </div>
+          </div>
+          <div class="m-b">
+            <div class="do">
+              <h4>やること</h4>
+              <ol>
+                <li>
+                  年間契約の契約書に、中途解約の条件を書く。決めるのは、申出から終了までの期間と、残りの期間の料金の扱い。
+                </li>
+                <li>初回の入金を確認してから、第1回のMTGを行う。</li>
+                <li>
+                  入金が期日から14日遅れたら、支援を止めて連絡する。この手順を契約時に伝えておく。
+                </li>
+                <li>
+                  先方の事情で中断が1か月を超えたら、「休止」に切り替えるかを当社から確認する（対策5の形に乗せる）。
+                </li>
+              </ol>
+              <dl class="meta">
+                <dt>担当</dt>
+                <dd>
+                  条件は鈴木さんが決める。契約書の文面は専門家の確認を取る。
+                </dd>
+                <dt>測り方</dt>
+                <dd>
+                  途中解約のときに協議が要った件数／未入金のまま終了した件数。
+                </dd>
+              </dl>
+            </div>
+            <div class="ev">
+              <h4>根拠</h4>
+              <ul>
+                <li>
+                  <b>中途解約の定めがなく協議になった。</b
+                  ><span class="co">C7社</span>は年間契約の開始直後に<span class="q"
+                    >経済的に大変ひっ迫します</span
+                  >とキャンセルを申出。定めがないため条件を協議し、合意書で4/30に終了。
+                </li>
+                <li>
+                  <b>未消化分を請求しなかった。</b
+                  ><span class="co">C2社</span>は12か月契約を4か月余りで合意解約。未消化の220万円（税込）は請求していない。6/3から社長の体調不良で中断していた。
+                </li>
+                <li>
+                  <b>未入金のまま連絡が途絶えた。</b
+                  ><span class="co">F5社</span>は申出もなく、未入金のまま終了。解約防止とは別に、入金確認の問題として扱う。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="m" id="m7">
+          <div class="m-h">
+            <span class="m-n">7</span>
+            <div>
+              <h3>事例を出す前に、先方の書面了承を取る</h3>
+              <p class="m-lead">
+                件数は1社ですが、原因がすべて当社にある唯一の解約です。事後の対応では止められませんでした。
+              </p>
+              <div class="m-tags">
+                <span class="tag now">今週から・社内ルール化</span
+                ><span class="tag">効く分類：G</span>
+              </div>
+            </div>
+          </div>
+          <div class="m-b">
+            <div class="do">
+              <h4>やること</h4>
+              <ol>
+                <li>
+                  対象は、社名・事例・実績の数字が外に出るものすべて。PR
+                  TIMES、LP、提案資料、note、SNS、セミナー資料。
+                </li>
+                <li>
+                  手順は4つ。①原稿を先方に送る　②メールかチャットで「この内容で公開してよい」の返信をもらう　③返信を案件フォルダに保存する　④公開する。返信がなければ公開しない。
+                </li>
+                <li>
+                  取り組み途中のものは「取り組み中」と書く。「完了」「成果が出た」と書けるのは、先方が数字を確認したものだけ。
+                </li>
+                <li>
+                  記事をまとめて作るときも同じ。実在の顧問先が1社でも入る記事は、この手順を通す。
+                </li>
+                <li>
+                  了承を取らない場合は、社名を出さず業種だけにする。これを既定にする。
+                </li>
+              </ol>
+              <dl class="meta">
+                <dt>担当</dt>
+                <dd>
+                  公開する人が了承の返信を確認する。今週中に1枚のルールにして社内に共有。
+                </dd>
+                <dt>測り方</dt>
+                <dd>
+                  実名の公開物のうち、了承の返信が保存されている割合（目標は全件）。
+                </dd>
+              </dl>
+            </div>
+            <div class="ev">
+              <h4>根拠</h4>
+              <ul>
+                <li>
+                  <b>契約1か月で解除。</b><span class="co">G1社</span>は、当社のPR
+                  TIMES記事が事前確認なしに先方の事例を載せ、取り組み途中の事項を「完了・成果が出ている」ように書いていた。
+                </li>
+                <li>
+                  <b>即日の取り下げでも止まらなかった。</b
+                  >7/9に取り下げを求められて即日対応したが、翌7/10に<span
+                    class="q"
+                    >今回の発生事象を受け…契約を解除することといたしたく</span
+                  >。
+                </li>
+                <li>
+                  <b>品質への不満ではない。</b
+                  >役務の中身ではなく、公開の手順だけが原因。手順を1つ足せば、同じことは起きない。
+                </li>
+                <li class="read-li">
+                  <span class="read">読み取り</span
+                  >事例は紹介や新規の獲得に使う場面が増えるので（対策4の4番）、公開物が増えるほど同じ事故の確率が上がります。件数が1社でも今週の対応としました。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="m" id="m8">
+          <div class="m-h">
+            <span class="m-n">8</span>
+            <div>
+              <h3>終了理由を3問で聞き、必ず残す</h3>
+              <p class="m-lead">
+                29社のうち7社は理由が分かりません。先方の言葉で理由を確認できているのは13社です。理由が残らないと、次の対策が作れません。
+              </p>
+              <div class="m-tags">
+                <span class="tag now">今週から・費用なし</span
+                ><span class="tag">効く分類：F</span>
+              </div>
+            </div>
+          </div>
+          <div class="m-b">
+            <div class="do">
+              <h4>やること</h4>
+              <ol>
+                <li>
+                  解約・非更新の申出を受けたら、窓口が誰であっても同じ3問を聞く。15分の面談か、チャットでの返信でよい。
+                  <ul>
+                    <li>やめる理由は何ですか</li>
+                    <li>役に立ったことは何ですか</li>
+                    <li>何があれば続けていましたか</li>
+                  </ul>
+                </li>
+                <li>
+                  ヨミ表突合シートに列を足す。終了理由（先方の言葉のまま）／分類A〜G／申出日／経路／戻る意向の有無。
+                </li>
+                <li>
+                  申出から7日以内に書く。月初の点検（対策1）で空欄を確かめる。
+                </li>
+                <li>
+                  理由が分からない7社のうち、未調査の1社を除く6社は、鈴木さんが分かる範囲を今日のMTGで埋める。
+                </li>
+                <li>
+                  期間が残っている<span class="co">F3社</span>（12/31まで）と<span class="co">F4社</span>（2027年1月まで）には、いまから3問を聞く。
+                </li>
+              </ol>
+              <dl class="meta">
+                <dt>担当</dt>
+                <dd>
+                  申出を受けた窓口。鈴木さんが窓口の案件は、聞いた内容を口頭で伝えて橋本さんが記入する形でもよい。
+                </dd>
+                <dt>測り方</dt>
+                <dd>
+                  終了した先のうち、理由と分類が書かれている割合（目標は全件）。
+                </dd>
+              </dl>
+            </div>
+            <div class="ev">
+              <h4>根拠</h4>
+              <ul>
+                <li>
+                  <b>理由不明が7社（29社の24%）。</b
+                  >7社とも鈴木さんが窓口の案件。
+                </li>
+                <li>
+                  <b>聞けば分かった可能性がある。</b><span class="co">F3社</span>は<span class="q"
+                    >社内で検討いたしました結果…更新は行わない</span
+                  >とメールで届き、理由は書かれていない。<span class="co">F4社</span>も同じ。<span class="co">F1社</span>は先方が鈴木さんに相談したうえで休止しており、理由は記録に残っていない。
+                </li>
+                <li>
+                  <b>先方の言葉で確認できたのは13社。</b
+                  >集計の確度で「明言」が13社、社内の報告や要約だけが6社、推測が2社、記録なしが1社。
+                </li>
+                <li>
+                  <b>申出の経路が散らばっている。</b
+                  >Messenger、ChatWork、メール、MTGでの口頭。ヨミ表には理由を書く欄がない。
+                </li>
+                <li class="read-li">
+                  <span class="read">読み取り</span
+                  >集計には解約率（全契約に対する割合）がありません。更新・再契約した先が対象から外れているためです。来月から「満了を迎えた社数」と「更新した社数」を一緒に記録すれば、対策の効き目を数字で追えます。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="blk" id="thismonth">
+        <h2><small>今月の会社別</small>12月に動く先と、やること</h2>
+        <p class="lead">
+          対策を個別の先に当てはめた提案です。兆しの内容は集計のとおり、対応は当方の案です。
+        </p>
+
+        <h3 class="sec">継続中で、兆しがある7社</h3>
+        <div class="acts">
+          <div class="act">
+            <h4><span class="co">K1社</span></h4>
+            <span class="when">今週中 ／ 対策1・2・5</span>
+            <p>
+              <b>兆し：</b>トライアルは11/30まで。<span class="q"
+                >成果が見えない</span
+              ><span class="q">投げられた感じ</span
+              >。宿題が止まり、9/24以降は催促に返信なし。
+            </p>
+            <p>
+              <b>対応：</b
+              >チャットの催促ではなく電話で連絡する。止まっている宿題を当社が作って渡し、成果物1つに絞った短い延長かスポットを示す。断られた場合も3問を聞く。
+            </p>
+          </div>
+          <div class="act">
+            <h4><span class="co">K2社</span></h4>
+            <span class="when">12月第2週まで ／ 対策3・5</span>
+            <p>
+              <b>兆し：</b
+              >12/31で期間が終わり、更新の行がない。10/23に全自動化を止めた（売上に直結しなかった）。8・9月の枠が未消化。
+            </p>
+            <p>
+              <b>対応：</b
+              >更新前レビューを入れる。売上に直結するテーマ1つに絞り直した計画と、未消化の枠の扱いを示す。縮小・休止も並べる。
+            </p>
+          </div>
+          <div class="act">
+            <h4><span class="co">K3社</span></h4>
+            <span class="when">今週中 ／ 対策3</span>
+            <p>
+              <b>兆し：</b
+              >12/31で期間が終わり、更新の行がない（ほかの兆しは記録なし）。
+            </p>
+            <p>
+              <b>対応：</b
+              >更新の意向を確かめ、ヨミ表に書く。来期にやることを1枚で示す。
+            </p>
+          </div>
+          <div class="act">
+            <h4><span class="co">K4社</span></h4>
+            <span class="when">12月第2週まで ／ 対策3</span>
+            <p><b>兆し：</b>8〜10月の休止を経て11/1に再開。期間は12/31まで。</p>
+            <p>
+              <b>対応：</b
+              >再開後の成果を1枚にまとめ、1月以降の計画と一緒に更新を話す。
+            </p>
+          </div>
+          <div class="act calm">
+            <h4><span class="co">K5社</span></h4>
+            <span class="when">12月中 ／ 対策2・3</span>
+            <p>
+              <b>兆し：</b
+              >3/31まで更新済み。雑談や方針相談で時間が終わり、実装が止まる懸念。
+            </p>
+            <p>
+              <b>対応：</b
+              >ゴールシートを今から使う。満了3か月前は12/31なので、年内か年明けすぐに更新前レビューを置く。
+            </p>
+          </div>
+          <div class="act calm">
+            <h4><span class="co">K6社</span></h4>
+            <span class="when">12月中 ／ 対策3</span>
+            <p>
+              <b>兆し：</b>ライトプランに縮小して継続中。期間は2027/2/28まで。
+            </p>
+            <p>
+              <b>対応：</b
+              >満了3か月前（11/30）をすでに過ぎている。12月中に意向を聞く。
+            </p>
+          </div>
+          <div class="act calm">
+            <h4><span class="co">K7社</span></h4>
+            <span class="when">四半期に1回 ／ 対策1</span>
+            <p><b>兆し：</b>定例のないスポット型で、利用の頻度が低い。</p>
+            <p>
+              <b>対応：</b
+              >四半期に1回、近況を聞く連絡を入れる。月初の点検の対象に加える。
+            </p>
+          </div>
+        </div>
+
+        <h3 class="sec">申出は受けたが、期間が残っている先</h3>
+        <div class="acts">
+          <div class="act">
+            <h4><span class="co">A3社</span>（12/31まで）</h4>
+            <span class="when">12月第2週まで ／ 対策4</span>
+            <p>
+              <b>先方の言葉：</b
+              ><span class="q">推進体制、ガイドラインが未整備</span
+              ><span class="q">いったん、AI関連の投資を整理</span>。
+            </p>
+            <p>
+              <b>対応：</b
+              >ガイドラインと推進体制の整備を、小さく期間を区切った形で示す。難しければスポットの窓口を残す。
+            </p>
+          </div>
+          <div class="act">
+            <h4><span class="co">A4社</span>（12/31まで）</h4>
+            <span class="when">12月第2週まで ／ 対策4・8</span>
+            <p>
+              <b>状況：</b
+              >申出に理由の記載はない。内製化が進んだ（議事録の要約）。10/13以降のMTGを確認できない。
+            </p>
+            <p>
+              <b>対応：</b
+              >3問で理由を聞く。月1回の点検かスポットの受け口を示す。
+            </p>
+          </div>
+          <div class="act calm">
+            <h4><span class="co">C1社</span>（12/31まで）</h4>
+            <span class="when">12月中 ／ 対策5</span>
+            <p>
+              <b>状況：</b>業績悪化でコンサル施策を全面的に整理（社内の報告）。
+            </p>
+            <p>
+              <b>対応：</b
+              >休止として扱えるかを確かめ、再開候補リストに載せる。3か月後に近況を聞く。
+            </p>
+          </div>
+          <div class="act calm">
+            <h4><span class="co">B4社</span>（12/31まで）</h4>
+            <span class="when">12月中 ／ 対策5</span>
+            <p>
+              <b>状況：</b
+              >自社サービスの確立に注力したい（要約）。宿題が止まっていた。12/1の定例で最終確認。
+            </p>
+            <p>
+              <b>対応：</b>止まった宿題を整理して渡し、再開候補リストに載せる。
+            </p>
+          </div>
+          <div class="act calm">
+            <h4><span class="co">F3社</span>（12/31まで）・<span class="co">F4社</span>（2027年1月まで）</h4>
+            <span class="when">今週中 ／ 対策8</span>
+            <p><b>状況：</b>メールで非更新の連絡。理由は書かれていない。</p>
+            <p>
+              <b>対応：</b
+              >鈴木さんから3問を聞く。答えによって休止・縮小・スポットを示す。
+            </p>
+          </div>
+          <div class="act calm">
+            <h4><span class="co">C5社</span>・<span class="co">C6社</span>（5月末に停止）</h4>
+            <span class="when">12月中 ／ 対策5</span>
+            <p>
+              <b>状況：</b
+              >どちらも業績・資金繰りが理由。売上が戻ったら相談したいという意向。
+            </p>
+            <p>
+              <b>対応：</b
+              >終了から6か月。近況を聞く連絡を入れる。再開候補リストの最初の2社にする。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="blk" id="schedule">
+        <h2><small>進め方</small>今週・12月中・1月からの3段階</h2>
+        <p class="lead">
+          費用がかからないものを今週に寄せ、決定が要るものは12月中に決めて1月から動かします。
+        </p>
+        <div class="sch">
+          <div>
+            <h3>今週（12/2〜12/4）</h3>
+            <ul>
+              <li>事例公開の了承ルールを1枚にして共有（対策7）</li>
+              <li>
+                ヨミ表突合シートに、兆しの5項目と終了理由の列を足す（対策1・8）
+              </li>
+              <li>理由が分からない先を、今日のMTGで埋める（対策8）</li>
+              <li><span class="co">K1社</span>・<span class="co">K3社</span>に連絡する</li>
+              <li><span class="co">F3社</span>・<span class="co">F4社</span>に3問を聞く</li>
+            </ul>
+          </div>
+          <div>
+            <h3>12月中</h3>
+            <ul>
+              <li>第1回の月次点検を行い、黄信号を洗い出す（対策1）</li>
+              <li><span class="co">K2社</span>・<span class="co">K4社</span>の更新前レビュー、<span class="co">K6社</span>の意向確認（対策3）</li>
+              <li>申出への返信の定型文を作る（対策5）</li>
+              <li>再開候補リストを作り、<span class="co">C5社</span>・<span class="co">C6社</span>に連絡（対策5）</li>
+              <li>卒業後メニューの範囲と値段を決める（対策4）</li>
+              <li>ゴールシートの雛形を作る（対策2）</li>
+            </ul>
+          </div>
+          <div>
+            <h3>1月から</h3>
+            <ul>
+              <li>
+                新規契約と更新の先から、ゴールシートと30日目の納品を始める（対策2）
+              </li>
+              <li>
+                満了3か月前の更新前レビューを、全契約の日程に入れる（対策3）
+              </li>
+              <li>
+                契約書に中途解約の条件を入れ、初回入金の確認を始める（対策6）
+              </li>
+              <li>
+                「満了を迎えた社数」と「更新した社数」を毎月記録する（対策8）
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="blk" id="decide">
+        <h2><small>決めること</small>今日のMTGで決めたい5点</h2>
+        <p class="lead">推奨を添えています。</p>
+        <div class="dec">
+          <div>
+            <b>どれから始めるか</b
+            ><span
+              >推奨：対策1・7・8・5を今週から。どれも費用がかからず、やめるのも簡単です。</span
+            >
+          </div>
+          <div>
+            <b>黄信号の基準と、声をかける担当</b
+            ><span
+              >推奨：基準は対策1の6項目。記入は各案件の窓口、赤信号の連絡は鈴木さん。</span
+            >
+          </div>
+          <div>
+            <b>更新の話を始める時期</b
+            ><span
+              >推奨：満了3か月前。16社のうち8社が満了の約2か月以上前に申出を済ませているため。</span
+            >
+          </div>
+          <div>
+            <b>卒業後メニューと降り先の値段・見せ方</b
+            ><span
+              >推奨：守りの整備は小さく期間を区切る。ライト・スポット・クラブは更新前レビューで並べて見せる。</span
+            >
+          </div>
+          <div>
+            <b>12月に動く先への対応</b
+            ><span
+              >推奨：<span class="co">K1社</span>・<span class="co">K3社</span>は今週、<span class="co">K2社</span>・<span class="co">K4社</span>は第2週までに動く。</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="blk" id="limits">
+        <h2><small>前提</small>この資料の読み方と限界</h2>
+        <div class="limits">
+          <ul>
+            <li>
+              <b>事実の出典は1つ。</b
+              >社数・日付・先方の言葉は、すべて「生成AI活用顧問
+              解約理由の集計」（2026年12月1日時点）からの引用です。当方で新たに調べた事実はありません。
+            </li>
+            <li>
+              <b>当方で数え直した数字。</b
+              >「申出の時期」（16社中8社など）と「先方の言葉で確認できた13社」は、集計の表から当方で数えました。
+            </li>
+            <li>
+              <b>「読み取り」と付けた箇所は解釈です。</b
+              >事実ではなく、対策を組み立てるための当方の考えです。
+            </li>
+            <li>
+              <b>目標の数字は置いていません。</b
+              >解約率の分母（全契約の社数）が集計にないためです。対策8の記録が1〜2か月たまってから決めることを勧めます。
+            </li>
+            <li>
+              <b>集計そのものの限界。</b
+              >確度が「社内」「推測」の先は、先方の文面を確認できていません。ChatWorkは各ルームの最新100件まで、SlackとDocの議事録は未調査です。理由の分類が今後変わる可能性があります。
+            </li>
+            <li>
+              <b>別契約は対象外。</b
+              >生成AI活用支援（別契約）の終了先は理由が調べられておらず、この資料には含めていません。
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        生成AI活用顧問
+        解約を防ぐ8つの対策と根拠　｜　2026年12月2日　｜　社内検討用
+      </div>
+    </footer>
+  </body>
+</html>
